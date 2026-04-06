@@ -1,0 +1,107 @@
+{
+  "cardsV2": [
+    {
+      "cardId": "unique-card-id",
+      "card": {
+        "header": {
+          "title": "Automated Periodic Monitoring Notification",
+          "subtitle": "A system-generated alerting assistant designed to support monitoring activities for Atheros platforms",
+          "imageUrl": "https://images.icon-icons.com/2072/PNG/512/alarm_alert_bell_internet_notice_notification_security_icon_127089.png",
+          "imageType": "CIRCLE"
+        },
+        "sections": [
+          {
+            "header": "Primary Monitoring Activities",
+            "widgets": [
+              {
+                "decoratedText": {
+                  "icon": {
+                    "iconUrl": "https://images.icon-icons.com/2699/PNG/512/sap_logo_icon_170763.png"
+                  },
+                  "button": {
+                    "icon": {
+                      "iconUrl": "https://images.icon-icons.com/2551/PNG/512/external_link_icon_152846.png"
+                    },
+                    "onClick": {
+                      "openLink": {
+                        "url": "https://google.com"
+                      }
+                    }
+                  },
+                  "topLabel": "Business Event Monitoring within TMP",
+                  "text": "Continuously observe and review all business events generated throughout the current day.",
+                  "wrapText": true
+                }
+              },
+              {
+                "decoratedText": {
+                  "icon": {
+                    "iconUrl": "https://images.icon-icons.com/2699/PNG/512/mulesoft_logo_icon_170933.png"
+                  },
+                  "button": {
+                    "icon": {
+                      "iconUrl": "https://images.icon-icons.com/2551/PNG/512/external_link_icon_152846.png"
+                    },
+                    "onClick": {
+                      "openLink": {
+                        "url": "https://google.com"
+                      }
+                    }
+                  },
+                  "topLabel": "API Monitoring through MuleSoft Platform",
+                  "text": "Actively monitor critical Atheros APIs, including but not limited to Onboarding and Order Management services, to promptly detect and investigate any errors, failures, or unusual system behavior.",
+                  "wrapText": true
+                }
+              }
+            ]
+          },
+          {
+            "header": "Secondary / Optional Monitoring Tasks",
+            "widgets": [
+              {
+                "decoratedText": {
+                  "icon": {
+                    "iconUrl": "https://images.icon-icons.com/2699/PNG/512/grafana_logo_icon_171048.png"
+                  },
+                  "topLabel": "Advanced Monitoring via Grafana Dashboards",
+                  "button": {
+                    "icon": {
+                      "iconUrl": "https://images.icon-icons.com/2551/PNG/512/external_link_icon_152846.png"
+                    },
+                    "onClick": {
+                      "openLink": {
+                        "url": "https://google.com"
+                      }
+                    }
+                  },
+                  "text": "Utilize Grafana dashboards to perform detailed order tracing and closely monitor specific visualization panels related to event flows.",
+                  "wrapText": true
+                }
+              },
+              {
+                "decoratedText": {
+                  "icon": {
+                    "knownIcon": "EMAIL"
+                  },
+                  "topLabel": "Automated Error Notification Emails",
+                  "text": "Regularly review your email inbox for any automated alerts triggered by MuleSoft integrations, especially those indicating failed business events, processing issues, or middleware connectivity disruptions that may require immediate attention.",
+                  "wrapText": true
+                }
+              }
+            ]
+          },
+          {
+            "header": "Incident Reporting and Escalation",
+            "widgets": [
+              {
+                "textParagraph": {
+                  "text": "During the monitoring process, if you identify any failures, errors, or inconsistencies related to a specific order, promptly report the issue within this chat channel. Simultaneously, coordinate with the relevant business stakeholders for validation or initiate an IT incident through the appropriate channels, depending on the severity and required course of action."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
